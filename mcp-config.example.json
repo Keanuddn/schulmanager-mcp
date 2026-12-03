@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "schulmanager": {
+      "command": "python3",
+      "args": ["/ABSOLUTER/PFAD/zum/Projekt/schulmanager-mcp/server.py"],
+      "env": {
+        "SCHULMANAGER_EMAIL": "deine-email",
+        "SCHULMANAGER_PASSWORD": "dein-passwort"
+      }
+    }
+  }
+}
